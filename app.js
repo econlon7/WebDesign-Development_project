@@ -49,7 +49,7 @@ app.get('/', (req, res) => {
   // set specifics for <head>
   head={title: "Home - Week 1"}
   // pass object to to render in "index"
-  res.render('index', {state, head});
+  res.render('index', {state, head, showSearch:true});
   // send this to terminal where node app is running
   console.log('home')
 
@@ -70,7 +70,7 @@ app.get('/shop', (req, res) => {
   const head = { title: 'Shop' };
   // pass the whole products array to the "shop" view
   // the view loops over it with {{#each products}}
-  res.render('shop', { state, head, products });
+  res.render('shop', { state, head, products, showSearch:true });
 });
 
 // product detail route - :id is a route parameter

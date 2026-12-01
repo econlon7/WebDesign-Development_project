@@ -12,7 +12,9 @@
           {{!-- cart.js puts the number of items into data-cart-count --}}
           <li><a class='{{#if state.cart}}active{{/if}}' href='/cart'>Cart (<span data-cart-count>0</span>)</a></li>
          
+         {{#if showSearch}}
           <li><input type="text" placeholder="Search.."></li>
+          {{/if}}
 
      </ul>
 </nav>
