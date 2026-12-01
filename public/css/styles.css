@@ -129,47 +129,92 @@ nav ul li input[type=text] {
 p {
     color: blue;
 }
-        #contact_layout
-        {
-            margin: 15px auto ;
-            padding: 20px;
-            width: 40%;
-            border: solid black;
-            background: white;
-            min-height: 500px;
-            min-width: 400px;
-        }
-        .required
-        {
-            font-weight: bold;
-            color: red;
-        }
-        label
-        {
-            width: 112px;
-            padding-right: 10px;
-            text-align: right;
-        }
-        .contactfloat
-        {
-        float: left;
-        }
-        input
-        {
-            margin-left: 1em;
-            margin-bottom: .5em;
-        }
-        #button
-        {
-            margin-left: 20%;
-        }
-        #button, #reset
-        {
-            margin-top: .5em;
-            width: 8em;
-            border: 2px solid black;
-        }
-        #button:hover, #reset:hover
-        {
-            background-color: aquamarine;
-        }
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 3rem 1.5rem;
+}
+
+.contact-intro h1 {
+  margin: 0 0 1rem;
+  font-size: 2.2rem;
+}
+
+/* your global "p { color: blue }" would otherwise apply here */
+.contact-intro p {
+  max-width: 28rem;
+  margin: 0;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* the white card */
+.contact-form {
+  padding: 1.5rem;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+}
+
+.required
+{
+    font-weight: bold;
+    color: red;
+}
+
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin: 0;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #eee;
+  font: inherit;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #000;
+  background: #fff;
+}
+
+.contact-form button {
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 4px;
+  background: #000;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #333;
+}
+
+/* stack the columns on phones */
+@media (max-width: 800px) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
