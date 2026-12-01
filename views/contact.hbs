@@ -1,7 +1,32 @@
-<main>
-    <h1>Contact</h1>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+    <main>
+        <h1>Contact</h1>
+        <p>We would love to hear from you! Please fill out the form below and we will get back to you as soon as possible.</p>
+        <p>Fields marked with an asterisk (*) are required.</p>
+        <section id="contact_layout">
+            <h2> Please enter the following information: </h2>
+            <form action="./valuessubmitted" method="get">
 
-        </p>
-</main>
+                <label class="contactfloat" for="first_name" >First name:<span class="required">*</span></label>
+                <input type="text" name="first_name" id="first_name" autofocus required><br>
+
+                <label class="contactfloat" for="last_name">Last name:</label>
+                <input type="text" name="last_name" id="last_name"><br>
+
+                <label class="contactfloat" for="email">Email:<span class="required">*</span></label>
+                <input type="email" name="email" id="email" required placeholder="janedoe@example.com">
+                <br>
+
+                <fieldset><legend>Contact type </legend>
+                
+                <input type="radio" id="type1" name="type" value="suggestion"><label for="Suggestion">Suggestion</label>
+                <input type="radio" id="type2" name="type" value="query"><label for="Query">Query</label>
+                </fieldset>
+                <br>
+
+                <label class="contactfloat" for="message">Message : <span class="required">*</span></label>
+                <textarea cols="40" rows="6" id="message" name="message" required placeholder="your message must be lest than 200 characters" data-maxlength="200"></textarea><br>
+                <input type="submit" name="submit" id="button" value="Submit">
+                <input type="reset" name="reset" id="reset">
+            </form>
+        </section>
+    </main>

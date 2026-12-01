@@ -2,8 +2,9 @@
 <main>
   <h1>Shop</h1>
 
+  <section class="container">
   {{#each products}}
-    <article>
+    <article class="card">
       <img src="{{image}}" alt="{{alt}}" width="300">
       <h2>{{name}}</h2>
       <p>Product ID: {{id}}</p>
@@ -13,4 +14,5 @@
       <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
     </article>
   {{/each}}
+  </section>
 </main>
