@@ -1,14 +1,16 @@
-
 <nav>
+     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+  <label for="nav-toggle" class="hamburger" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
      <ul>
           <li ><a  class='{{#if state.home}}active{{/if}}' href='/'>Home</a></li>     
           <li><a class='{{#if state.shop}}active{{/if}}' href='/shop'>Shop</a></li>
           <li><a class='{{#if state.contact}}active{{/if}}' href='/contact'>Contact</a></li>
           {{!-- cart.js puts the number of items into data-cart-count --}}
           <li><a class='{{#if state.cart}}active{{/if}}' href='/cart'>Cart (<span data-cart-count>0</span>)</a></li>
-         
-         
-         
          
           <li><input type="text" placeholder="Search.."></li>
 

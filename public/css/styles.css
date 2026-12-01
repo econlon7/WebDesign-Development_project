@@ -23,15 +23,84 @@ body {
   transform: translate3D(0, -2px, 0);
 }
 nav {
+  position: relative;
     margin: 0px;
     height: 100px;
     padding: 1px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
     background-image: url(../images/anncapictures-coffee-1198273.jpg);
     background-size: cover;
+
+}
+
+/* hide the checkbox but keep it accessible to keyboards */
+.nav-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* hamburger icon: hidden on desktop */
+.hamburger {
+    margin-left: auto;
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 1s;
+}
+
+/* mobile layout */
+@media (max-width: 700px) {
+  .hamburger {
+    display: flex;
+  }
+
+  nav ul {
+    display: none;          /* collapsed by default */
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* when the checkbox is ticked, show the menu */
+  .nav-toggle:checked ~ ul {
+    display: flex;
+  }
+
+  /* animate the icon into an X */
+  .nav-toggle:checked ~ .hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .nav-toggle:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  .nav-toggle:checked ~ .hamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  /* keyboard focus ring on the icon */
+  .nav-toggle:focus-visible ~ .hamburger {
+    outline: 2px solid currentColor;
+  }
 }
 nav ul {
     list-style: none;
     padding-left: 0;
+    width: 100%;
 }
 
 nav li {
@@ -76,12 +145,12 @@ p {
             font-weight: bold;
             color: red;
         }
-        /* label
+        label
         {
             width: 112px;
             padding-right: 10px;
             text-align: right;
-        } */
+        }
         .contactfloat
         {
         float: left;
