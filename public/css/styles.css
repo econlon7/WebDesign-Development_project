@@ -1,7 +1,6 @@
 html,
 body {
-    width: 90%;
-    margin: 0 auto;
+    margin: 0px;
     padding: 0px;
 
 }
@@ -44,7 +43,7 @@ nav {
 
 /* hamburger icon: hidden on desktop */
 .hamburger {
-    margin-left: auto;
+/* margin-left: auto; */
   display: none;
   flex-direction: column;
   gap: 5px;
@@ -119,11 +118,11 @@ nav ul li a:hover {
     background-color: rgb(100, 0, 27);
 }
 nav ul li input[type=text] {
-  float: right;
+  float: center;
   padding: 6px;
   border: none;
   margin-top: 8px;
-  margin-right: 16px;
+  margin-left: 16px;
   font-size: 17px;
 }
 
