@@ -10,11 +10,23 @@
           <li><a class='{{#if state.shop}}active{{/if}}' href='/shop'>Shop</a></li>
           <li><a class='{{#if state.contact}}active{{/if}}' href='/contact'>Contact</a></li>
           {{!-- cart.js puts the number of items into data-cart-count --}}
-          <li><a class='{{#if state.cart}}active{{/if}}' href='/cart'>Cart (<span data-cart-count>0</span>)</a></li>
-         
-         {{#if showSearch}}
-          <li><input type="text" placeholder="Search.."></li>
+          {{#if showSearch}}
+          <li class="nav-search"><input type="text" placeholder="Search.."></li>
           {{/if}}
+
+          <li class="nav-right">
+               <a class='link {{#if state.account}}active{{/if}}' href='/account'>
+               <img class="icon" src='/images/user.png' alt='Account'>
+               <span class="label">Account</span>
+               </a>
+               </li>
+          <li>
+               <a class='link {{#if state.checkout}}active{{/if}}' href='/cart'>
+               <img class="icon" src='/images/shopping-bag.png' alt='Cart'>
+               <span class="label">Cart(<span data-cart-count>0</span>)</span>
+               </a>
+          </li>
+         
 
      </ul>
 </nav>
