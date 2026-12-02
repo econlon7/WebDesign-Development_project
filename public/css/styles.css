@@ -1,7 +1,8 @@
-html,
+:root,
 body {
     margin: 0px;
     padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
 }
 .container {
@@ -28,9 +29,9 @@ nav {
     padding: 1px;
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    background-image: url(../images/anncapictures-coffee-1198273.jpg);
-    background-size: cover;
+    background-color: rgb(226, 151, 191);
+    /* background-image: url(../images/anncapictures-coffee-1198273.jpg); */
+    /* background-size: cover; */
 
 }
 
@@ -67,6 +68,10 @@ nav {
     display: flex;
   }
 
+  .nav-search {
+    display: none;  /* hide the search box on mobile */
+  }
+
   nav ul {
     display: none;          /* collapsed by default */
     flex-direction: column;
@@ -96,21 +101,34 @@ nav {
     outline: 2px solid currentColor;
   }
 }
+/* stack the columns on phones */
+@media (max-width: 800px) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
 nav ul {
     list-style: none;
     padding-left: 0;
+    margin-left: 25px;
     width: 100%;
 }
 
 nav li {
     display: inline;
+    margin-right: 55px;
 
 }
 
 .active {
     color: white;
     background-color: green;
-    padding: 0.5em;
+    /* padding: 0.5em; */
 }
 
 nav ul li a:hover {
@@ -118,11 +136,8 @@ nav ul li a:hover {
     background-color: rgb(100, 0, 27);
 }
 nav ul li input[type=text] {
-  float: center;
   padding: 6px;
   border: none;
-  margin-top: 8px;
-  margin-left: 16px;
   font-size: 17px;
 }
 
@@ -207,14 +222,64 @@ p {
 .contact-form button:hover {
   background: #333;
 }
+/* desktop only, so it doesn't override the mobile "display: none" */
+@media (min-width: 701px) {
+  nav ul {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
 
-/* stack the columns on phones */
-@media (max-width: 800px) {
-  .contact {
-    grid-template-columns: 1fr;
+  .nav-right {
+    margin-left: auto;   /* pushes Account and Cart to the right edge */
   }
-  .form-row {
-    flex-direction: column;
-    gap: 0;
+  .nav-search {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
   }
+}
+
+.link {
+  display: inline-flex;
+  flex-direction: column;   /* icon on top, text underneath */
+  align-items: center;
+  gap: 2px;
+  padding: 4px 10px;
+  text-decoration: none;
+  vertical-align: middle;
+}
+.icon {
+  width: 28px;
+  height: 28px;
+  vertical-align: middle;
+}
+.label {
+  font-size: 0.85rem;
+  color: #222;
+}
+
+.categories {
+  padding: 2rem 1.5rem;
+}
+
+.categories h2 {
+  text-align: center;
+  margin: 0 0 1.5rem;
+}
+
+.category-list {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 1rem;
+  overflow-x: auto;                 /* scrolls sideways when they don't fit */
+  scroll-snap-type: x mandatory;
+}
+
+.category-list li {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
 }
