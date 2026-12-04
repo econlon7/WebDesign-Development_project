@@ -43,7 +43,11 @@ function cartSummaryHTML(total) {
 
 // HTML shown when the cart has nothing in it
 function emptyCartHTML() {
-  return `<p>Your cart is empty. <a href="/shop">Visit the shop</a></p>`;
+  return `
+  <div class="empty-cart">
+  <h3>Your cart is empty.</h3>
+  <p><a href="/shop">Continue shopping</a> to add some items to your cart.</p>
+  </div>`;
 }
 
 // ---------- reading and saving the cart ----------
