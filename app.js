@@ -70,6 +70,13 @@ app.get('/contact', (req, res) => {
     console.log('account')
   });
 
+  app.get('/signup', (req, res) => {
+    state={signup : true}
+    head={title:"Sign Up"}
+    res.render('signup', { state, head});
+    console.log('signup')
+  });
+
 // shop route - lists every product
 app.get('/shop', (req, res) => {
   const state = { shop: true };
