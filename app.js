@@ -81,9 +81,13 @@ app.get('/contact', (req, res) => {
 app.get('/shop', (req, res) => {
   const state = { shop: true };
   const head = { title: 'Shop' };
+
+  const {category} = req.query;
+  const filteredProducts = category ? products.filter(p => p.category.toLowerCase() === category.toLowerCase()) : products;
+
   // pass the whole products array to the "shop" view
   // the view loops over it with {{#each products}}
-  res.render('shop', { state, head, products, showSearch:true });
+  res.render('shop', { state, head, products: filteredProducts, showSearch:true });
 });
 
 // product detail route - :id is a route parameter

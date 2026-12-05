@@ -1,93 +1,137 @@
 [
   {
     "id": "1",
-    "name": "Morning Blend Coffee",
-    "category": "Coffee",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 12.5,
+    "name": "Hearty Chicken Dog Food",
+    "category": "Dogs",
+    "description": "Complete dry food made with real chicken and brown rice. 2kg bag for adult dogs.",
+    "price": 14.99,
     "image": "/images/products/product-1.svg",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "alt": "Placeholder image for Hearty Chicken Dog Food"
   },
   {
     "id": "2",
-    "name": "Dark Roast Espresso",
-    "category": "Coffee",
-    "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
-    "price": 100.95,
+    "name": "Tough Chew Rope Toy",
+    "category": "Dogs",
+    "description": "Knotted cotton rope toy for tug-of-war and chewing. Good for medium to large dogs.",
+    "price": 6.5,
     "image": "/images/products/product-2.svg",
-    "alt": "Placeholder image for Dark Roast Espresso"
+    "alt": "Placeholder image for Tough Chew Rope Toy"
   },
   {
     "id": "3",
-    "name": "Decaf Colombian",
-    "category": "Coffee",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
+    "name": "Padded Dog Harness",
+    "category": "Dogs",
+    "description": "Adjustable no-pull harness with soft padding and a reflective strip. Available in sizes S to L.",
+    "price": 19.95,
     "image": "/images/products/product-3.svg",
-    "alt": "Placeholder image for Decaf Colombian"
+    "alt": "Placeholder image for Padded Dog Harness"
   },
   {
     "id": "4",
-    "name": "Ethiopian Single Origin",
-    "category": "Coffee",
-    "description": "Light roast with bright citrus and floral notes. 250g whole beans.",
-    "price": 15.5,
+    "name": "Salmon Delight Cat Food",
+    "category": "Cats",
+    "description": "Wet cat food in gravy with real salmon. Pack of 12 x 85g pouches.",
+    "price": 9.99,
     "image": "/images/products/product-4.svg",
-    "alt": "Placeholder image for Ethiopian Single Origin"
+    "alt": "Placeholder image for Salmon Delight Cat Food"
   },
   {
     "id": "5",
-    "name": "Ceramic Pour-Over",
-    "category": "Brewing",
-    "description": "Hand-glazed dripper that brews one perfect cup at a time.",
+    "name": "Cosy Cat Bed",
+    "category": "Cats",
+    "description": "Soft round bed with raised sides and a machine-washable cover. 50cm wide.",
     "price": 24.0,
     "image": "/images/products/product-5.svg",
-    "alt": "Placeholder image for Ceramic Pour-Over"
+    "alt": "Placeholder image for Cosy Cat Bed"
   },
   {
     "id": "6",
-    "name": "Glass Cafetière",
-    "category": "Brewing",
-    "description": "Classic 8-cup French press with a stainless steel filter.",
-    "price": 29.99,
+    "name": "Feather Wand Teaser",
+    "category": "Cats",
+    "description": "Extendable wand with a feather and bell on the end. Keeps indoor cats active.",
+    "price": 4.5,
     "image": "/images/products/product-6.svg",
-    "alt": "Placeholder image for Glass Cafetière"
+    "alt": "Placeholder image for Feather Wand Teaser"
   },
   {
     "id": "7",
-    "name": "Hand Coffee Grinder",
-    "category": "Brewing",
-    "description": "Adjustable ceramic burrs for anything from espresso to cold brew.",
-    "price": 39.0,
+    "name": "Rabbit Meadow Mix",
+    "category": "Small-animals",
+    "description": "Timothy hay, herbs and dried flowers blended for rabbits. 1kg bag.",
+    "price": 7.25,
     "image": "/images/products/product-7.svg",
-    "alt": "Placeholder image for Hand Coffee Grinder"
+    "alt": "Placeholder image for Rabbit Meadow Mix"
   },
   {
     "id": "8",
-    "name": "Gooseneck Kettle",
-    "category": "Brewing",
-    "description": "1 litre stovetop kettle with a slim spout for precise pouring.",
-    "price": 34.5,
+    "name": "Hamster Exercise Wheel",
+    "category": "Small-animals",
+    "description": "Quiet silent-spin wheel with a solid running surface. 20cm diameter.",
+    "price": 11.5,
     "image": "/images/products/product-8.svg",
-    "alt": "Placeholder image for Gooseneck Kettle"
+    "alt": "Placeholder image for Hamster Exercise Wheel"
   },
   {
     "id": "9",
-    "name": "Travel Mug",
-    "category": "Accessories",
-    "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
-    "price": 18.5,
+    "name": "Guinea Pig Hideaway",
+    "category": "Small-animals",
+    "description": "Woven willow tunnel hideout that is safe to chew. Suits guinea pigs and rabbits.",
+    "price": 8.75,
     "image": "/images/products/product-9.svg",
-    "alt": "Placeholder image for Travel Mug"
+    "alt": "Placeholder image for Guinea Pig Hideaway"
   },
   {
     "id": "10",
-    "name": "Coffee Scoop",
-    "category": "Accessories",
-    "description": "Precision measuring scoop for consistent coffee-to-water ratios.",
-    "price": 9.99,
+    "name": "Tropical Fish Flakes",
+    "category": "Fish",
+    "description": "Balanced daily flake food for tropical freshwater fish. 100g tub.",
+    "price": 5.99,
     "image": "/images/products/product-10.svg",
-    "alt": "Placeholder image for Coffee Scoop"
+    "alt": "Placeholder image for Tropical Fish Flakes"
+  },
+  {
+    "id": "11",
+    "name": "Starter Fish Tank Kit",
+    "category": "Fish",
+    "description": "20 litre tank with LED lighting, filter and heater. Everything you need to get started.",
+    "price": 59.99,
+    "image": "/images/products/product-11.svg",
+    "alt": "Placeholder image for Starter Fish Tank Kit"
+  },
+  {
+    "id": "12",
+    "name": "Aquarium Decor Castle",
+    "category": "Fish",
+    "description": "Hand-painted resin castle with hiding spots for small fish. Safe for freshwater and saltwater.",
+    "price": 13.0,
+    "image": "/images/products/product-12.svg",
+    "alt": "Placeholder image for Aquarium Decor Castle"
+  },
+  {
+    "id": "13",
+    "name": "Garden Bird Seed Mix",
+    "category": "Birds",
+    "description": "High energy seed mix with sunflower hearts and peanuts for wild garden birds. 2kg bag.",
+    "price": 8.5,
+    "image": "/images/products/product-13.svg",
+    "alt": "Placeholder image for Garden Bird Seed Mix"
+  },
+  {
+    "id": "14",
+    "name": "Hanging Bird Feeder",
+    "category": "Birds",
+    "description": "Weatherproof seed feeder with four feeding ports and a metal hanging loop.",
+    "price": 12.95,
+    "image": "/images/products/product-14.svg",
+    "alt": "Placeholder image for Hanging Bird Feeder"
+  },
+  {
+    "id": "15",
+    "name": "Budgie Swing and Bell Set",
+    "category": "Birds",
+    "description": "Wooden perch swing with a bell and mirror toy to keep budgies entertained.",
+    "price": 6.99,
+    "image": "/images/products/product-15.svg",
+    "alt": "Placeholder image for Budgie Swing and Bell Set"
   }
-
 ]
