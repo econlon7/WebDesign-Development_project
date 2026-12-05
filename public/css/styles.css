@@ -1,3 +1,4 @@
+/* Desktop styling / all styling */
 :root,
 body {
     margin: 0px;
@@ -50,76 +51,6 @@ nav {
   pointer-events: none;
 }
 
-/* hamburger icon: hidden on desktop */
-.hamburger {
-/* margin-left: auto; */
-  display: none;
-  flex-direction: column;
-  gap: 5px;
-  padding: 12px;
-  cursor: pointer;
-}
-
-.hamburger span {
-  display: block;
-  width: 26px;
-  height: 3px;
-  
-  background: currentColor;
-  border-radius: 2px;
-  transition: transform 0.3s, opacity 1s;
-}
-
-/* mobile layout */
-@media (max-width: 700px) {
-  .hamburger {
-    display: flex;
-  }
-
-  .nav-search {
-    display: none;  /* hide the search box on mobile */
-  }
-
-  nav ul {
-    display: none;          /* collapsed by default */
-    flex-direction: column;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  /* when the checkbox is ticked, show the menu */
-  .nav-toggle:checked ~ ul {
-    display: flex;
-  }
-
-  /* animate the icon into an X */
-  .nav-toggle:checked ~ .hamburger span:nth-child(1) {
-    transform: translateY(8px) rotate(45deg);
-  }
-  .nav-toggle:checked ~ .hamburger span:nth-child(2) {
-    opacity: 0;
-  }
-  .nav-toggle:checked ~ .hamburger span:nth-child(3) {
-    transform: translateY(-8px) rotate(-45deg);
-  }
-
-  /* keyboard focus ring on the icon */
-  .nav-toggle:focus-visible ~ .hamburger {
-    outline: 2px solid currentColor;
-  }
-}
-/* stack the columns on phones */
-@media (max-width: 800px) {
-  .contact {
-    grid-template-columns: 1fr;
-  }
-  .form-row {
-    flex-direction: column;
-    gap: 0;
-  }
-}
-
 nav ul {
     list-style: none;
     padding-left: 0;
@@ -136,7 +67,6 @@ nav li {
 .active {
     color: white;
     background-color: green;
-    /* padding: 0.5em; */
 }
 
 nav ul li a:hover {
@@ -246,8 +176,13 @@ p {
     transform: translate(-50%, -50%);
   }
 }
-
-.link {
+.nav-left {
+  text-decoration: none;
+  font-size: large;
+  font-weight: bold;
+  color: #000;
+}
+.icon-top {
   display: inline-flex;
   flex-direction: column;   /* icon on top, text underneath */
   align-items: center;
@@ -269,18 +204,18 @@ p {
   text-align: center;
   padding: 2rem;
 }
-.category {
+main {
   margin: 1rem;
 }
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));   /* 4 across, allowed to shrink */
   gap: 1rem;
   padding: 1rem;
 }
+
 .category-grid .card {
-  margin: 1rem;
-  padding: 1rem;
+  margin: 0;          /* the grid gap handles spacing */
   width: auto;
   text-align: center;
 }
@@ -323,3 +258,82 @@ p {
   display: inline;
   margin: 0;
 }
+
+/* mobile styling */
+
+/* hamburger icon: hidden on desktop */
+.hamburger {
+/* margin-left: auto; */
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 1s;
+}
+
+/* mobile layout */
+@media (max-width: 700px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-search {
+    display: none;  /* hide the search box on mobile */
+  }
+
+  nav ul {
+    display: none;          /* collapsed by default */
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* when the checkbox is ticked, show the menu */
+  .nav-toggle:checked ~ ul {
+    display: flex;
+  }
+
+  /* animate the icon into an X */
+  .nav-toggle:checked ~ .hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .nav-toggle:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  .nav-toggle:checked ~ .hamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  /* keyboard focus ring on the icon */
+  .nav-toggle:focus-visible ~ .hamburger {
+    outline: 2px solid currentColor;
+  }
+}
+/* stack the columns on phones */
+@media (max-width: 800px) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+/* phones: 1 across */
+@media (max-width: 600px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
