@@ -73,6 +73,7 @@ nav ul li a:hover {
     color: white;
     background-color: rgb(100, 0, 27);
 }
+
 nav ul li input[type=text] {
   padding: 6px;
   border: none;
@@ -259,6 +260,11 @@ main {
   margin: 0;
 }
 
+.logo {
+  width: 70px;
+  height: 60px;
+  vertical-align: middle;
+}
 
 /* mobile styling */
 
