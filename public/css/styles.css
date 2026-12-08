@@ -259,6 +259,7 @@ main {
   margin: 0;
 }
 
+
 /* mobile styling */
 
 /* hamburger icon: hidden on desktop */
@@ -280,8 +281,12 @@ main {
   border-radius: 2px;
   transition: transform 0.3s, opacity 1s;
 }
+.login-img {
+  background-image: url(images\IrishWolfHound.jpg) ;
+    /* background-size: cover; */
 
-/* mobile layout */
+}
+/* mobile layout ===============================================================================================*/
 @media (max-width: 700px) {
   .hamburger {
     display: flex;
