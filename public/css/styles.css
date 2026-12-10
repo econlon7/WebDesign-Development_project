@@ -84,6 +84,14 @@ nav ul li input[type=text] {
 p {
     color: black;
 }
+.checkout *,
+.checkout *::before,
+.checkout *::after,
+.contact *,
+.contact *::before,
+.contact *::after {
+  box-sizing: border-box;
+}
 .contact {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -279,7 +287,135 @@ main {
   height: 60px;
   vertical-align: middle;
 }
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-height: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  align-items: start;
+}
 
+.product-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.product-info h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.8rem;
+}
+
+.checkout {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.checkout-layout {
+}
+
+.checkout h2 {
+  margin: 0 0 1rem;
+  font-size: 1.3rem;
+}
+
+.checkout-form section {
+  margin-bottom: 2rem;
+}
+
+/* inputs */
+.checkout-form input[type=text],
+.checkout-form input[type=email] {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d9c3b8;
+  border-radius: 6px;
+  background: #fff;
+  font: inherit;
+}
+
+.checkout-form input:focus {
+  outline: 2px solid #CC8B86;
+}
+
+/* side-by-side fields */
+.field-row {
+  display: grid;
+  gap: 1rem;
+}
+.field-row.two   { grid-template-columns: 1fr 1fr; }
+.field-row.three { grid-template-columns: repeat(3, 1fr); }
+
+/* checkbox line */
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* payment tiles: the radio is hidden and the label is the tile */
+.pay-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.pay-option input {
+  position: absolute;
+  opacity: 0;
+}
+
+.pay-option span {
+  display: block;
+  padding: 0.9rem;
+  border: 1px solid #d9c3b8;
+  border-radius: 6px;
+  background: #fff;
+  text-align: center;
+  cursor: pointer;
+}
+
+.pay-option input:checked + span {
+  border: 2px solid #7D4F50;
+  font-weight: 600;
+}
+
+.pay-option input:focus-visible + span {
+  outline: 2px solid #000;
+}
+
+/* big button */
+.place-order {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #CC8B86;
+  color: #000;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.place-order:hover {
+  background: #b8736e;
+}
+
+/* phones: one column, summary below the form */
+@media (max-width: 800px) {
+  .checkout-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
 /* mobile styling */
 
 /* hamburger icon: hidden on desktop */
