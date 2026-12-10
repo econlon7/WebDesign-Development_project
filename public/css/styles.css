@@ -4,6 +4,7 @@ body {
     margin: 0px;
     padding: 0px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F9EAE1;
 
 }
 .container {
@@ -13,9 +14,9 @@ body {
   flex-wrap: wrap;
 }
 .card {
-  margin: 1rem;
+  margin: 0.5rem;
   padding: 1rem;
-  background: rgb(195, 199, 233);
+  background: rgb(204, 139, 134);
   width: 300px;
   height: 380px;
   border-radius: 12px;
@@ -38,7 +39,7 @@ nav {
     padding: 1px;
     display: flex;
     flex-wrap: wrap;
-    background-color: rgb(226, 151, 191);
+    background-color: rgb(125, 79, 80);
     /* background-image: url(../images/anncapictures-coffee-1198273.jpg); */
     /* background-size: cover; */
 
@@ -66,7 +67,7 @@ nav li {
 
 .active {
     color: white;
-    background-color: green;
+    background-color: #CC8B86;
 }
 
 nav ul li a:hover {
@@ -206,7 +207,7 @@ p {
   padding: 2rem;
 }
 main {
-  margin: 1rem;
+  margin: 0.5rem;
 }
 .category-grid {
   display: grid;
@@ -217,7 +218,7 @@ main {
 .category-card {
   margin: 1rem;
   padding: 1rem;
-  background: rgb(195, 199, 233);
+  background: rgb(204, 139, 134);
   width: 200px;
   border-radius: 12px;
   overflow: hidden;
@@ -253,7 +254,7 @@ main {
   border-radius: 12px;
   text-align: center;
   color: #fff;
-  background-color: #afadff;
+  background-color: #CC8B86;
 }
 .contact-form input[type=checkbox] {
   width: 1.1rem;
