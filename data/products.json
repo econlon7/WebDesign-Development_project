@@ -5,7 +5,7 @@
     "category": "Dogs",
     "description": "Complete dry food made with real chicken and brown rice. 2kg bag for adult dogs.",
     "price": 14.99,
-    "image": "/images/kalhh-food-bowl-281978_1920.jpg",
+    "image": "/images/products/kalhh-food-bowl-281978_1920.jpg",
     "alt": "Placeholder image for Hearty Chicken Dog Food"
   },
   {
@@ -14,7 +14,7 @@
     "category": "Dogs",
     "description": "Knotted cotton rope toy for tug-of-war and chewing. Good for medium to large dogs.",
     "price": 6.5,
-    "image": "/images/jimsluder-dog-3434535_1920.jpg",
+    "image": "/images/products/jimsluder-dog-3434535_1920.jpg",
     "alt": "Placeholder image for Tough Chew Rope Toy"
   },
   {
@@ -23,7 +23,7 @@
     "category": "Dogs",
     "description": "Adjustable no-pull harness with soft padding and a reflective strip. Available in sizes S to L.",
     "price": 19.95,
-    "image": "/images/dendoktoor-cairn-terrier-7164194_1920.jpg",
+    "image": "/images/products/dendoktoor-cairn-terrier-7164194_1920.jpg",
     "alt": "Placeholder image for Padded Dog Harness"
   },
   {
@@ -32,7 +32,7 @@
     "category": "Cats",
     "description": "Wet cat food in gravy with real salmon. Pack of 12 x 85g pouches.",
     "price": 9.99,
-    "image": "/images/rotbart94-cats-4372525_1920.jpg",
+    "image": "/images/products/rotbart94-cats-4372525_1920.jpg",
     "alt": "Placeholder image for Salmon Delight Cat Food"
   },
   {
@@ -41,7 +41,7 @@
     "category": "Cats",
     "description": "Soft round bed with raised sides and a machine-washable cover. 50cm wide.",
     "price": 24.0,
-    "image": "/images/guvo59-european-shorthair-7559077_1920.jpg",
+    "image": "/images/products/guvo59-european-shorthair-7559077_1920.jpg",
     "alt": "Placeholder image for Cosy Cat Bed"
   },
   {
@@ -50,7 +50,7 @@
     "category": "Cats",
     "description": "Extendable wand with a feather and bell on the end. Keeps indoor cats active.",
     "price": 4.5,
-    "image": "/images/sandyh277-cat-teaser-5669833_1920.jpg",
+    "image": "/images/products/sandyh277-cat-teaser-5669833_1920.jpg",
     "alt": "Placeholder image for Feather Wand Teaser"
   },
   {
