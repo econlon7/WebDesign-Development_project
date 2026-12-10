@@ -246,14 +246,12 @@ main {
 .promo {
   display: flex;
   flex-direction: column;
-  height: 50px;
   align-items: center;
-  gap: 1rem;
   min-height: 150px;
   padding: 2rem 1.5rem;
   border-radius: 12px;
   text-align: center;
-  color: #fff;
+  justify-content: end;
   background-color: #CC8B86;
 }
 .contact-form input[type=checkbox] {
@@ -276,8 +274,8 @@ main {
   margin: 0;
 }
 
-.logo {
-  width: 70px;
+#logo {
+  width: auto;
   height: 60px;
   vertical-align: middle;
 }
@@ -307,25 +305,44 @@ margin-left: auto;
 
 /* mobile layout ===============================================================================================*/
 @media (max-width: 700px) {
+nav {
+    height: auto;
+    min-height: 100px;
+    align-items: center;
+  }
+
   .hamburger {
     display: flex;
   }
 
   .nav-search {
-    display: none;  /* hide the search box on mobile */
+    display: none;
   }
 
+  /* dissolve the <ul> so its items sit directly in the nav bar */
   nav ul {
-    display: none;          /* collapsed by default */
-    flex-direction: column;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+    display: contents;
   }
 
-  /* when the checkbox is ticked, show the menu */
-  .nav-toggle:checked ~ ul {
-    display: flex;
+  nav li {
+    margin-right: 0;
+  }
+
+  /* push account and cart to the right edge */
+  .nav-right {
+    margin-left: auto;
+  }
+
+  /* page links: hidden until the hamburger is ticked, then a full-width row below the bar */
+  .nav-menu-item {
+    display: none;
+    order: 5;
+    flex-basis: 100%;
+    padding: 0.5rem 1rem;
+  }
+
+  .nav-toggle:checked ~ ul .nav-menu-item {
+    display: block;
   }
 
   /* animate the icon into an X */
@@ -343,8 +360,23 @@ margin-left: auto;
   .nav-toggle:focus-visible ~ .hamburger {
     outline: 2px solid currentColor;
   }
+  
+  .contact {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+  #logo {
+    width: 50px;
+    height: auto;
+  }
+  .promo-row {
+    grid-template-columns: 1fr;
+  }
 }
-/* stack the columns on phones */
+/* stack the columns on phones
 @media (max-width: 800px) {
   .contact {
     grid-template-columns: 1fr;
@@ -353,7 +385,7 @@ margin-left: auto;
     flex-direction: column;
     gap: 0;
   }
-}
+} */
 /* phones: 1 across */
 @media (max-width: 600px) {
   .category-grid {

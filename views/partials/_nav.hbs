@@ -8,11 +8,11 @@
      <ul>
           <li >
                <a  class='nav-left {{#if state.home}}active{{/if}}' href='/'>
-               <img class="logo" src="\images\elionas-silhouette-1314467_1920.svg" alt="logo">
+               <img id="logo" src="\images\elionas-silhouette-1314467_1920.svg" alt="logo">
                </a>
           </li>     
-          <li><a class='nav-left {{#if state.shop}}active{{/if}}' href='/shop'>Shop</a></li>
-          <li><a class='nav-left {{#if state.contact}}active{{/if}}' href='/contact'>Contact</a></li>
+          <li class="nav-menu-item"><a class='nav-left {{#if state.shop}}active{{/if}}' href='/shop'>Shop</a></li>
+          <li class="nav-menu-item"><a class='nav-left {{#if state.contact}}active{{/if}}' href='/contact'>Contact</a></li>
           {{!-- cart.js puts the number of items into data-cart-count --}}
           {{#if showSearch}}
           <li class="nav-search"><input type="text" placeholder="Search.."></li>
