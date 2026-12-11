@@ -21,7 +21,7 @@ function cartItemHTML(product, qty) {
       <div class="cart-item-details">
         <a href="/product/${product.id}">${product.name}</a>
         <p class="price">${euro(product.price)} each</p>
-      </div>
+      
       <label for="qty-${product.id}">Quantity</label>
       <input type="number" id="qty-${product.id}" min="1" max="99"
              value="${qty}" data-qty="${product.id}">
@@ -29,6 +29,7 @@ function cartItemHTML(product, qty) {
       <button type="button" data-remove="${product.id}">
         Remove <span class="visually-hidden">${product.name}</span>
       </button>
+      </div>
     </li>`;
 }
 

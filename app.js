@@ -63,26 +63,26 @@ app.get('/contact', (req, res) => {
     console.log('contact')
   });
 
-  app.get('/account', (req, res) => {
-    state={account : true}
-    head={title:"Account"}
-    res.render('account', { state, head});
-    console.log('account')
-  });
+app.get('/account', (req, res) => {
+  state={account : true}
+  head={title:"Account"}
+  res.render('account', { state, head});
+  console.log('account')
+});
 
-  app.get('/signup', (req, res) => {
-    state={signup : true}
-    head={title:"Sign Up"}
-    res.render('signup', { state, head});
-    console.log('signup')
-  });
+app.get('/signup', (req, res) => {
+  state={signup : true}
+  head={title:"Sign Up"}
+  res.render('signup', { state, head});
+  console.log('signup')
+});
 
-    app.get('/aboutus', (req, res) => {
-    state={aboutus : true}
-    head={title:"About Us"}
-    res.render('aboutus', { state, head});
-    console.log('aboutus')
-  });
+  app.get('/aboutus', (req, res) => {
+  state={aboutus : true}
+  head={title:"About Us"}
+  res.render('aboutus', { state, head});
+  console.log('aboutus')
+});
 
 
 // shop route - lists every product
