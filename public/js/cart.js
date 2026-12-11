@@ -17,8 +17,8 @@ const CART_KEY = 'cart';
 function cartItemHTML(product, qty) {
   return `
     <li class="cart-item">
-      <img src="${product.image}" alt="" width="80" height="80">
-      <div class="cart-item-details">
+      <img src="${product.image}" alt="" width="140" height="140">
+      <div>
         <a href="/product/${product.id}">${product.name}</a>
         <p class="price">${euro(product.price)} each</p>
       
