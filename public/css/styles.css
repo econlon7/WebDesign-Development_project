@@ -84,6 +84,9 @@ nav ul li input[type=text] {
 p {
     color: black;
 }
+.cart-item{
+  list-style: none;
+}
 .checkout *,
 .checkout *::before,
 .checkout *::after,
@@ -312,9 +315,6 @@ main {
   max-width: 1100px;
   margin: 0 auto;
   padding: 1rem;
-}
-
-.checkout-layout {
 }
 
 .checkout h2 {
