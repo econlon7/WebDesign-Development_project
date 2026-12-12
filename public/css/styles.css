@@ -1,9 +1,9 @@
 :root {
   --color-bg: #F9EAE1;
-  --color-primary: #CC8B86;
+  --color-primary: #ac6f70;
   --color-primary-hover: #b8736e;
-  --color-dark: #7D4F50;
-  --color-nav-hover: rgb(100, 0, 27);
+  --color-dark:  #CC8B86;
+  --color-nav-hover: #a1012c;
   --color-border: #d9c3b8;
   --color-text: #000;
   --color-surface: #fff;
@@ -177,7 +177,7 @@ p {
 .required
 {
     font-weight: bold;
-    color: red;
+    color: darkred;
 }
 
 
@@ -229,8 +229,8 @@ p {
   padding: var(--space-xs);
   font-size: 1.5rem;
 }
-#split h2 {
-  font-size: 4rem;
+#split h1 {
+  font-size: 3.5rem;
 }
 /* desktop only, so it doesn't override the mobile "display: none" */
 @media (min-width: 701px) {
@@ -503,6 +503,12 @@ main {
 
 .place-order:hover {
   background: var(--color-primary-hover);
+}
+#not-found {
+  max-width: 600px;
+  margin: var(--space-xl) auto;
+  padding: var(--space-s);
+  text-align: center;
 }
 
 /* phones: one column, summary below the form */

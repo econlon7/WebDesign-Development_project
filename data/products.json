@@ -59,7 +59,7 @@
     "category": "Small-animals",
     "description": "Timothy hay, herbs and dried flowers blended for rabbits. 1kg bag.",
     "price": 7.25,
-    "image": "/images/products/product-7.svg",
+    "image": "/images/products/r391n4-animal-2193958_1920.jpg",
     "alt": "Placeholder image for Rabbit Meadow Mix"
   },
   {
@@ -68,7 +68,7 @@
     "category": "Small-animals",
     "description": "Quiet silent-spin wheel with a solid running surface. 20cm diameter.",
     "price": 11.5,
-    "image": "/images/products/product-8.svg",
+    "image": "/images/products/tahanadakila-roborowski-4725847_1920.jpg",
     "alt": "Placeholder image for Hamster Exercise Wheel"
   },
   {
@@ -77,7 +77,7 @@
     "category": "Small-animals",
     "description": "Woven willow tunnel hideout that is safe to chew. Suits guinea pigs and rabbits.",
     "price": 8.75,
-    "image": "/images/products/product-9.svg",
+    "image": "/images/products/geoworld-guinea-pig-8084010_1920.jpg",
     "alt": "Placeholder image for Guinea Pig Hideaway"
   },
   {
@@ -86,7 +86,7 @@
     "category": "Fish",
     "description": "Balanced daily flake food for tropical freshwater fish. 100g tub.",
     "price": 5.99,
-    "image": "/images/products/product-10.svg",
+    "image": "public/images/products/lancier-fish-7564701_1920.jpg",
     "alt": "Placeholder image for Tropical Fish Flakes"
   },
   {
@@ -95,7 +95,7 @@
     "category": "Fish",
     "description": "20 litre tank with LED lighting, filter and heater. Everything you need to get started.",
     "price": 59.99,
-    "image": "/images/products/product-11.svg",
+    "image": "/images/products/suutapsinhvat0-fresh-980406_1920.jpg",
     "alt": "Placeholder image for Starter Fish Tank Kit"
   },
   {
@@ -104,7 +104,7 @@
     "category": "Fish",
     "description": "Hand-painted resin castle with hiding spots for small fish. Safe for freshwater and saltwater.",
     "price": 13.0,
-    "image": "/images/products/product-12.svg",
+    "image": "/images/products/heungsoon-goofy-4351822_1920.jpg",
     "alt": "Placeholder image for Aquarium Decor Castle"
   },
   {
@@ -113,7 +113,7 @@
     "category": "Birds",
     "description": "High energy seed mix with sunflower hearts and peanuts for wild garden birds. 2kg bag.",
     "price": 8.5,
-    "image": "/images/products/product-13.svg",
+    "image": "/images/products/georgeb2-sparrow-5829380_1920.jpg",
     "alt": "Placeholder image for Garden Bird Seed Mix"
   },
   {
@@ -122,7 +122,7 @@
     "category": "Birds",
     "description": "Weatherproof seed feeder with four feeding ports and a metal hanging loop.",
     "price": 12.95,
-    "image": "/images/products/product-14.svg",
+    "image": "/images/products/ray_shrewsberry-bird-feeder-7737764_1920.jpg",
     "alt": "Placeholder image for Hanging Bird Feeder"
   },
   {
@@ -131,7 +131,7 @@
     "category": "Birds",
     "description": "Wooden perch swing with a bell and mirror toy to keep budgies entertained.",
     "price": 6.99,
-    "image": "/images/products/product-15.svg",
+    "image": "/images/products/saer_78-parakeet-7842918_1920.jpg",
     "alt": "Placeholder image for Budgie Swing and Bell Set"
   }
 ]

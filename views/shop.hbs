@@ -1,11 +1,10 @@
-
 <main>
   <h1>Shop</h1>
 
   <section class="container">
   {{#each products}}
     <article class="card">
-      <img src="{{image}}" alt="{{alt}}" width="300">
+      <img src="{{image}}" alt="{{alt}}" width="300" height="200" loading="lazy">
       <h2><a href="/product/{{id}}">{{name}}</a></h2>
       <h3>Category: {{category}}</h3>
       <p>Price: {{euro price}}</p>
